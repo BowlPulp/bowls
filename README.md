@@ -2,10 +2,10 @@
   <a href="https://bowls.dev"><img src="https://bowls.dev/opengraph-image" alt="bowls.dev" width="720" /></a>
 </p>
 
-<h1 align="center">bowls.dev — free components</h1>
+<h1 align="center">A bowl full of good UI.</h1>
 
 <p align="center">
-  77 minimal, animated React components and 14 blocks for startup sites and apps.<br/>
+  77 free, minimal, animated React components and 14 blocks from <a href="https://bowls.dev">bowls.dev</a>.<br/>
   Copy them in, make them yours. MIT licensed.
 </p>
 
