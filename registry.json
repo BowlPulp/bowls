@@ -1628,8 +1628,8 @@
         "motion"
       ],
       "registryDependencies": [
-        "BowlPulp/bowls/spring-toggle",
-        "BowlPulp/bowls/number-ticker"
+        "@bowls/spring-toggle",
+        "@bowls/number-ticker"
       ],
       "files": [
         {
@@ -1652,7 +1652,7 @@
       "title": "Navbar block",
       "description": "Full width at the top, then tucks into a floating pill as you scroll. Links fold into a menu on phones.",
       "registryDependencies": [
-        "BowlPulp/bowls/pill-navbar"
+        "@bowls/pill-navbar"
       ],
       "files": [
         {
@@ -1678,7 +1678,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "BowlPulp/bowls/number-ticker"
+        "@bowls/number-ticker"
       ],
       "files": [
         {
@@ -1704,7 +1704,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "BowlPulp/bowls/tilt-card"
+        "@bowls/tilt-card"
       ],
       "files": [
         {
@@ -1750,8 +1750,8 @@
       "title": "Call to action block",
       "description": "A dark closing band with a big line, a colour-shifting phrase, an email field that morphs as it sends, and three reassurances.",
       "registryDependencies": [
-        "BowlPulp/bowls/aurora-text",
-        "BowlPulp/bowls/morph-submit"
+        "@bowls/aurora-text",
+        "@bowls/morph-submit"
       ],
       "files": [
         {
@@ -1777,7 +1777,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "BowlPulp/bowls/roll-hover"
+        "@bowls/roll-hover"
       ],
       "files": [
         {
@@ -1909,8 +1909,8 @@
         "motion"
       ],
       "registryDependencies": [
-        "BowlPulp/bowls/zoom-modal",
-        "BowlPulp/bowls/number-stepper"
+        "@bowls/zoom-modal",
+        "@bowls/number-stepper"
       ],
       "files": [
         {
@@ -1933,8 +1933,8 @@
       "title": "Contact block",
       "description": "A heading with a hand-drawn circle, ways to reach you, topic chips and a form whose button morphs as it sends.",
       "registryDependencies": [
-        "BowlPulp/bowls/scribble",
-        "BowlPulp/bowls/morph-submit"
+        "@bowls/scribble",
+        "@bowls/morph-submit"
       ],
       "files": [
         {

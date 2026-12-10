@@ -21,13 +21,16 @@ Built with **React 19**, **Tailwind CSS v4** and **Motion**. Every component is 
 
 ## Install
 
-With the shadcn CLI, straight from this repo:
-
 ```bash
-npx shadcn@latest add BowlPulp/bowls/jelly-button
+npx shadcn@latest add @bowls/jelly-button
 ```
 
-Or through the bowls.dev registry (add it to `components.json` once):
+That's it. Swap `jelly-button` for any component name below. Blocks start with `block-`, e.g. `@bowls/block-login`.
+
+<details>
+<summary>Getting "Unknown registry @bowls"?</summary>
+
+Add the registry to your `components.json` once, then run the command again:
 
 ```json
 {
@@ -37,11 +40,9 @@ Or through the bowls.dev registry (add it to `components.json` once):
 }
 ```
 
-```bash
-npx shadcn@latest add @bowls/jelly-button
-```
+</details>
 
-Or just copy the file from [`registry/`](./registry) into your project. Each folder has the component and a `demo.tsx` showing it in use.
+Prefer not to use a CLI? Copy the file from [`registry/`](./registry) into your project. Each folder has the component and a `demo.tsx` showing it in use.
 
 ## Components
 
