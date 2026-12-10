@@ -1,0 +1,1955 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "bowls",
+  "homepage": "https://bowls.dev",
+  "items": [
+    {
+      "name": "jelly-button",
+      "type": "registry:component",
+      "title": "Jelly Button",
+      "description": "A chunky button that squashes like jelly when you press it.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/jelly-button/jelly-button.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/jelly-button.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/jelly-button"
+      }
+    },
+    {
+      "name": "aurora-text",
+      "type": "registry:component",
+      "title": "Aurora Text",
+      "description": "Text filled with slowly drifting colour.",
+      "files": [
+        {
+          "path": "registry/aurora-text/aurora-text.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/aurora-text.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/aurora-text"
+      }
+    },
+    {
+      "name": "typewriter",
+      "type": "registry:component",
+      "title": "Typewriter",
+      "description": "Types, holds and deletes a list of words, each in its own colour.",
+      "files": [
+        {
+          "path": "registry/typewriter/typewriter.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/typewriter.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/typewriter"
+      }
+    },
+    {
+      "name": "fade-grid",
+      "type": "registry:component",
+      "title": "Fade Grid",
+      "description": "A hairline grid that fades out towards the edges and drifts very slowly behind your hero.",
+      "files": [
+        {
+          "path": "registry/fade-grid/fade-grid.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/fade-grid.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/fade-grid"
+      }
+    },
+    {
+      "name": "pulse-rings",
+      "type": "registry:component",
+      "title": "Pulse Rings",
+      "description": "Hairline rings that ripple slowly out from the centre, like a quiet radar behind your content.",
+      "files": [
+        {
+          "path": "registry/pulse-rings/pulse-rings.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/pulse-rings.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/pulse-rings"
+      }
+    },
+    {
+      "name": "not-found",
+      "type": "registry:component",
+      "title": "404 Page",
+      "description": "A calm 404: chunky rounded digits that lean towards the pointer, with a small blue moon orbiting the number and passing behind it. Drop your own buttons underneath.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/not-found/not-found.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/not-found.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/not-found"
+      }
+    },
+    {
+      "name": "not-found-terminal",
+      "type": "registry:component",
+      "title": "404 Terminal",
+      "description": "A developer-tool 404: the request and its 404 response typing out line by line in a quiet terminal.",
+      "files": [
+        {
+          "path": "registry/not-found-terminal/not-found-terminal.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/not-found-terminal.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/not-found-terminal"
+      }
+    },
+    {
+      "name": "not-found-search",
+      "type": "registry:component",
+      "title": "404 Search",
+      "description": "A helpful 404 with just a search field and a short list of popular pages.",
+      "files": [
+        {
+          "path": "registry/not-found-search/not-found-search.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/not-found-search.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/not-found-search"
+      }
+    },
+    {
+      "name": "mac-window",
+      "type": "registry:component",
+      "title": "Mac Window",
+      "description": "A macOS-style window with real traffic lights: symbols appear on hover, close fades it out, minimise tucks it into a pill, and zoom grows it to fill the space.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/mac-window/mac-window.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/mac-window.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/mac-window"
+      }
+    },
+    {
+      "name": "flip-card",
+      "type": "registry:component",
+      "title": "Flip Card",
+      "description": "Click to flip it over in 3D and see the back.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/flip-card/flip-card.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/flip-card.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/flip-card"
+      }
+    },
+    {
+      "name": "spice-slider",
+      "type": "registry:component",
+      "title": "Spice Slider",
+      "description": "A range slider that heats up from green to red, with a value bubble.",
+      "files": [
+        {
+          "path": "registry/spice-slider/spice-slider.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/spice-slider.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/spice-slider"
+      }
+    },
+    {
+      "name": "bar-chart",
+      "type": "registry:component",
+      "title": "Bar Chart",
+      "description": "Colourful bars that grow in, with a tooltip on hover.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/bar-chart/bar-chart.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/bar-chart.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/bar-chart"
+      }
+    },
+    {
+      "name": "pour-toggle",
+      "type": "registry:component",
+      "title": "Pour Toggle",
+      "description": "Tip the bowl: a splash falls, and the new theme ripples out from where it lands.",
+      "files": [
+        {
+          "path": "registry/pour-toggle/pour-toggle.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/pour-toggle.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/pour-toggle"
+      }
+    },
+    {
+      "name": "spring-toggle",
+      "type": "registry:component",
+      "title": "Spring Toggle",
+      "description": "A switch with a little squish in its step.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/spring-toggle/spring-toggle.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/spring-toggle.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/spring-toggle"
+      }
+    },
+    {
+      "name": "text-scramble",
+      "type": "registry:component",
+      "title": "Text Scramble",
+      "description": "Glyph-shuffling reveal on mount or hover.",
+      "files": [
+        {
+          "path": "registry/text-scramble/text-scramble.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/text-scramble.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/text-scramble"
+      }
+    },
+    {
+      "name": "breadcrumb-trail",
+      "type": "registry:component",
+      "title": "Breadcrumb Trail",
+      "description": "Breadcrumbs that stay tidy on deep pages: the middle folds into a … menu, and a soft highlight slides under each crumb.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/breadcrumb-trail/breadcrumb-trail.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/breadcrumb-trail.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/breadcrumb-trail"
+      }
+    },
+    {
+      "name": "stepper",
+      "type": "registry:component",
+      "title": "Stepper",
+      "description": "Progress through a multi-step flow: the line fills as you advance, finished steps get a drawn tick and the current one pulses.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/stepper/stepper.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/stepper.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/stepper"
+      }
+    },
+    {
+      "name": "range-slider",
+      "type": "registry:component",
+      "title": "Range Slider",
+      "description": "A two-thumb range slider with floating value bubbles and an optional histogram that lights up inside the range.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/range-slider/range-slider.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/range-slider.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/range-slider"
+      }
+    },
+    {
+      "name": "number-stepper",
+      "type": "registry:component",
+      "title": "Number Stepper",
+      "description": "A − / + quantity picker: the number rolls as it changes, holding a button speeds up, and limits answer with a shake.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/number-stepper/number-stepper.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/number-stepper.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/number-stepper"
+      }
+    },
+    {
+      "name": "zoom-modal",
+      "type": "registry:component",
+      "title": "Zoom Modal",
+      "description": "A dialog that grows out of the button you clicked and shrinks back into it, so it's always clear where it came from.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/zoom-modal/zoom-modal.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/zoom-modal.tsx"
+        }
+      ],
+      "categories": [
+        "overlays"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/zoom-modal"
+      }
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:component",
+      "title": "Hover Card",
+      "description": "A rich preview that blooms out of a link after a short hover, like profile cards on social sites. You can move into it.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hover-card/hover-card.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/hover-card.tsx"
+        }
+      ],
+      "categories": [
+        "overlays"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/hover-card"
+      }
+    },
+    {
+      "name": "leaderboard",
+      "type": "registry:component",
+      "title": "Leaderboard",
+      "description": "A live ranking: when scores change, rows slide past each other into place and movers flash a green or red arrow.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/leaderboard/leaderboard.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/leaderboard.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/leaderboard"
+      }
+    },
+    {
+      "name": "gauge",
+      "type": "registry:component",
+      "title": "Gauge",
+      "description": "A semicircle dial whose needle swings past the value on a spring and settles, with coloured zones for good and bad.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/gauge/gauge.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/gauge.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/gauge"
+      }
+    },
+    {
+      "name": "parallax-layers",
+      "type": "registry:component",
+      "title": "Parallax Layers",
+      "description": "A scene of layers that drift at different speeds as it scrolls past: far things move slowly, near things rush by.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/parallax-layers/parallax-layers.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/parallax-layers.tsx"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/parallax-layers"
+      }
+    },
+    {
+      "name": "cursor-follower",
+      "type": "registry:component",
+      "title": "Cursor Follower",
+      "description": "A soft blob that trails the cursor, swells over links and shows a label over anything with data-cursor. Off on touch screens.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/cursor-follower/cursor-follower.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/cursor-follower.tsx"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/cursor-follower"
+      }
+    },
+    {
+      "name": "pixel-trail",
+      "type": "registry:component",
+      "title": "Pixel Trail",
+      "description": "The cursor paints chunky pixels onto a hidden grid, cycling through colours, and each one fades like a retro screen. A sprite paints on its own when you're away.",
+      "files": [
+        {
+          "path": "registry/pixel-trail/pixel-trail.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/pixel-trail.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/pixel-trail"
+      }
+    },
+    {
+      "name": "silk-waves",
+      "type": "registry:component",
+      "title": "Silk Waves",
+      "description": "Dozens of fine threads rippling like a sheet of silk in a breeze, shading from one colour to the next. They part around the cursor.",
+      "files": [
+        {
+          "path": "registry/silk-waves/silk-waves.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/silk-waves.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/silk-waves"
+      }
+    },
+    {
+      "name": "pill-navbar",
+      "type": "registry:component",
+      "title": "Pill Navbar",
+      "description": "A full-width navbar that gathers itself into a floating, blurred pill once you scroll, and spreads back out at the top.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/pill-navbar/pill-navbar.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/pill-navbar.tsx"
+        }
+      ],
+      "categories": [
+        "navbars"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/pill-navbar"
+      }
+    },
+    {
+      "name": "hover-navbar",
+      "type": "registry:component",
+      "title": "Hover Navbar",
+      "description": "A navbar where one soft highlight glides after the cursor from link to link, and the current page keeps a dot.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/hover-navbar/hover-navbar.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/hover-navbar.tsx"
+        }
+      ],
+      "categories": [
+        "navbars"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/hover-navbar"
+      }
+    },
+    {
+      "name": "mega-navbar",
+      "type": "registry:component",
+      "title": "Mega Navbar",
+      "description": "A Stripe-style navbar: one dropdown glides between menus, morphing its size while the content slides in from the side.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/mega-navbar/mega-navbar.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/mega-navbar.tsx"
+        }
+      ],
+      "categories": [
+        "navbars"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/mega-navbar"
+      }
+    },
+    {
+      "name": "autohide-navbar",
+      "type": "registry:component",
+      "title": "Autohide Navbar",
+      "description": "Slips out of the way when you scroll down to read and slides back the moment you scroll up, with a progress line.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/autohide-navbar/autohide-navbar.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/autohide-navbar.tsx"
+        }
+      ],
+      "categories": [
+        "navbars"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/autohide-navbar"
+      }
+    },
+    {
+      "name": "tab-bar",
+      "type": "registry:component",
+      "title": "Tab Bar",
+      "description": "A mobile app's bottom tab bar: a bubble slides to the tab you tap, the icon hops and its label appears. Badges bounce in.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/tab-bar/tab-bar.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/tab-bar.tsx"
+        }
+      ],
+      "categories": [
+        "navbars"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/tab-bar"
+      }
+    },
+    {
+      "name": "hold-button",
+      "type": "registry:component",
+      "title": "Hold Button",
+      "description": "For actions that need a moment's thought: press and hold while a fill sweeps across, and it only fires once it's full.",
+      "files": [
+        {
+          "path": "registry/hold-button/hold-button.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/hold-button.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/hold-button"
+      }
+    },
+    {
+      "name": "morph-submit",
+      "type": "registry:component",
+      "title": "Morph Submit",
+      "description": "A submit button that shrinks into a spinner while it works, then opens back out with a tick, or shakes with a cross if it fails.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/morph-submit/morph-submit.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/morph-submit.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/morph-submit"
+      }
+    },
+    {
+      "name": "border-beam-button",
+      "type": "registry:component",
+      "title": "Border Beam Button",
+      "description": "A dark button with a comet of light running laps around its border. The beam speeds up on hover.",
+      "files": [
+        {
+          "path": "registry/border-beam-button/border-beam-button.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/border-beam-button.tsx"
+        }
+      ],
+      "categories": [
+        "buttons"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/border-beam-button"
+      }
+    },
+    {
+      "name": "number-ticker",
+      "type": "registry:component",
+      "title": "Number Ticker",
+      "description": "A number whose digits roll like an odometer whenever it changes. Commas and decimals stay put.",
+      "files": [
+        {
+          "path": "registry/number-ticker/number-ticker.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/number-ticker.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/number-ticker"
+      }
+    },
+    {
+      "name": "marker-highlight",
+      "type": "registry:component",
+      "title": "Marker Highlight",
+      "description": "Words that get swiped with a highlighter pen as they scroll into view, slightly uneven like a real marker.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/marker-highlight/marker-highlight.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/marker-highlight.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/marker-highlight"
+      }
+    },
+    {
+      "name": "sliding-tabs",
+      "type": "registry:component",
+      "title": "Sliding Tabs",
+      "description": "Tabs with a pill that glides between them, and a panel that slides in from the side you're moving towards.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/sliding-tabs/sliding-tabs.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/sliding-tabs.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/sliding-tabs"
+      }
+    },
+    {
+      "name": "stretch-dots",
+      "type": "registry:component",
+      "title": "Stretch Dots",
+      "description": "Pagination dots for carousels and onboarding. The current dot stretches into a pill that squeezes across as you move.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/stretch-dots/stretch-dots.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/stretch-dots.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/stretch-dots"
+      }
+    },
+    {
+      "name": "tag-input",
+      "type": "registry:component",
+      "title": "Tag Input",
+      "description": "Type and press Enter or comma to turn words into chips, with suggestions, duplicate shakes and a two-step backspace.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/tag-input/tag-input.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/tag-input.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/tag-input"
+      }
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:component",
+      "title": "Radio Group",
+      "description": "Radio buttons on real inputs: the ring fills, the dot settles in, and arrow keys move between options. Plain rows or bordered option cards, with descriptions, prices and disabled options.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/radio-group/radio-group.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/radio-group.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/radio-group"
+      }
+    },
+    {
+      "name": "swatch-picker",
+      "type": "registry:component",
+      "title": "Swatch Picker",
+      "description": "A row of colour dots in a soft tray. A lens glides to the one you pick, the dot draws a tick and the colour's name slides in. A proper radio group, arrow keys included.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/swatch-picker/swatch-picker.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/swatch-picker.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/swatch-picker"
+      }
+    },
+    {
+      "name": "star-rating",
+      "type": "registry:component",
+      "title": "Star Rating",
+      "description": "Stars that light up as you hover, then pop and throw sparks when you pick one. A proper radio group underneath.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/star-rating/star-rating.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/star-rating.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/star-rating"
+      }
+    },
+    {
+      "name": "bottom-sheet",
+      "type": "registry:component",
+      "title": "Bottom Sheet",
+      "description": "A mobile-style sheet that slides up from the bottom. Drag the handle down or flick it to dismiss.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/bottom-sheet/bottom-sheet.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/bottom-sheet.tsx"
+        }
+      ],
+      "categories": [
+        "overlays"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/bottom-sheet"
+      }
+    },
+    {
+      "name": "spring-tooltip",
+      "type": "registry:component",
+      "title": "Spring Tooltip",
+      "description": "A tooltip that pops up on a spring and leans after the cursor as you move, like it hangs from a thread.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/spring-tooltip/spring-tooltip.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/spring-tooltip.tsx"
+        }
+      ],
+      "categories": [
+        "overlays"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/spring-tooltip"
+      }
+    },
+    {
+      "name": "activity-rings",
+      "type": "registry:component",
+      "title": "Activity Rings",
+      "description": "Concentric progress rings, fitness-app style, that wind up as they scroll into view and lap round when you beat a goal.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/activity-rings/activity-rings.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/activity-rings.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/activity-rings"
+      }
+    },
+    {
+      "name": "stat-sparkline",
+      "type": "registry:component",
+      "title": "Stat Sparkline",
+      "description": "A KPI card: the number counts up, a badge shows the change, and a sparkline draws itself that you can scrub.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/stat-sparkline/stat-sparkline.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/stat-sparkline.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/stat-sparkline"
+      }
+    },
+    {
+      "name": "contribution-heatmap",
+      "type": "registry:component",
+      "title": "Contribution Heatmap",
+      "description": "A GitHub-style activity calendar whose squares ripple in column by column, with a tooltip for each day.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/contribution-heatmap/contribution-heatmap.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/contribution-heatmap.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/contribution-heatmap"
+      }
+    },
+    {
+      "name": "donut-chart",
+      "type": "registry:component",
+      "title": "Donut Chart",
+      "description": "A donut whose slices sweep in one after another. Hover a slice or its legend row to pop it out and see its share.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/donut-chart/donut-chart.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/donut-chart.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/donut-chart"
+      }
+    },
+    {
+      "name": "scroll-reveal",
+      "type": "registry:component",
+      "title": "Scroll Reveal",
+      "description": "Wrap a list or grid and each child eases in one after another as it scrolls into view. Rise, blur, scale or slide.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/scroll-reveal/scroll-reveal.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/scroll-reveal.tsx"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/scroll-reveal"
+      }
+    },
+    {
+      "name": "scroll-progress",
+      "type": "registry:component",
+      "title": "Scroll Progress",
+      "description": "Shows how far through a page you are: a springy bar across the top, or a ring that turns into a back-to-top button.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/scroll-progress/scroll-progress.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/scroll-progress.tsx"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/scroll-progress"
+      }
+    },
+    {
+      "name": "swipe-deck",
+      "type": "registry:component",
+      "title": "Swipe Deck",
+      "description": "A pile of cards you drag and throw left or right. Each one tucks back in at the bottom of the pile.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/swipe-deck/swipe-deck.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/swipe-deck.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/swipe-deck"
+      }
+    },
+    {
+      "name": "ticket-stub",
+      "type": "registry:component",
+      "title": "Ticket Stub",
+      "description": "A paper ticket with a perforated stub. Drag the stub down to tear it off, and a new one slots back in.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/ticket-stub/ticket-stub.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/ticket-stub.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/ticket-stub"
+      }
+    },
+    {
+      "name": "expand-card",
+      "type": "registry:component",
+      "title": "Expand Card",
+      "description": "A row of cards that grow smoothly into a full panel when clicked, and shrink back into place when closed.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/expand-card/expand-card.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/expand-card.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/expand-card"
+      }
+    },
+    {
+      "name": "ring-text-loader",
+      "type": "registry:component",
+      "title": "Ring Text Loader",
+      "description": "Your brand name set around a slowly turning ring, with a spinner arc chasing the other way inside it.",
+      "files": [
+        {
+          "path": "registry/ring-text-loader/ring-text-loader.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/ring-text-loader.tsx"
+        }
+      ],
+      "categories": [
+        "loaders"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/ring-text-loader"
+      }
+    },
+    {
+      "name": "letter-wave-loader",
+      "type": "registry:component",
+      "title": "Letter Wave Loader",
+      "description": "A quiet loader: a soft wave passes through your brand name, lifting each letter into focus in turn.",
+      "files": [
+        {
+          "path": "registry/letter-wave-loader/letter-wave-loader.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/letter-wave-loader.tsx"
+        }
+      ],
+      "categories": [
+        "loaders"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/letter-wave-loader"
+      }
+    },
+    {
+      "name": "liquid-fill-loader",
+      "type": "registry:component",
+      "title": "Liquid Fill Loader",
+      "description": "Your brand name in outline, filling up with rippling liquid. Pass real progress, or let it loop.",
+      "files": [
+        {
+          "path": "registry/liquid-fill-loader/liquid-fill-loader.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/liquid-fill-loader.tsx"
+        }
+      ],
+      "categories": [
+        "loaders"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/liquid-fill-loader"
+      }
+    },
+    {
+      "name": "pulse-mark-loader",
+      "type": "registry:component",
+      "title": "Pulse Mark Loader",
+      "description": "A logo mark breathing in the middle while soft rings ripple out from it, like sonar. Calm enough for a splash screen.",
+      "files": [
+        {
+          "path": "registry/pulse-mark-loader/pulse-mark-loader.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/pulse-mark-loader.tsx"
+        }
+      ],
+      "categories": [
+        "loaders"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/pulse-mark-loader"
+      }
+    },
+    {
+      "name": "ripple-dots",
+      "type": "registry:component",
+      "title": "Ripple Dots",
+      "description": "A dotted grid like a still pond. Moving drops pebbles in it, and rings of swelling dots spread out and fade.",
+      "files": [
+        {
+          "path": "registry/ripple-dots/ripple-dots.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/ripple-dots.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/ripple-dots"
+      }
+    },
+    {
+      "name": "warp-stars",
+      "type": "registry:component",
+      "title": "Warp Stars",
+      "description": "A starfield flying towards you. Press and hold to jump to warp speed and watch the stars stretch into streaks.",
+      "files": [
+        {
+          "path": "registry/warp-stars/warp-stars.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/warp-stars.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/warp-stars"
+      }
+    },
+    {
+      "name": "ascii-field",
+      "type": "registry:component",
+      "title": "ASCII Field",
+      "description": "A drifting field of characters, like weather drawn in a terminal. The cursor carries a lens that lights up the text under it.",
+      "files": [
+        {
+          "path": "registry/ascii-field/ascii-field.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/ascii-field.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/ascii-field"
+      }
+    },
+    {
+      "name": "life-grid",
+      "type": "registry:component",
+      "title": "Life Grid",
+      "description": "Conway's Game of Life as a background: gliders, blinkers and still lifes that evolve on their own, and you can draw new life with the cursor.",
+      "files": [
+        {
+          "path": "registry/life-grid/life-grid.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/life-grid.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/life-grid"
+      }
+    },
+    {
+      "name": "dot-grid",
+      "type": "registry:component",
+      "title": "Dot Grid",
+      "description": "A quiet dotted background that wakes up around the cursor.",
+      "files": [
+        {
+          "path": "registry/dot-grid/dot-grid.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/dot-grid.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/dot-grid"
+      }
+    },
+    {
+      "name": "tilt-card",
+      "type": "registry:component",
+      "title": "Tilt Card",
+      "description": "A card that tilts in 3D to follow the pointer.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/tilt-card/tilt-card.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/tilt-card.tsx"
+        }
+      ],
+      "categories": [
+        "cards"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/tilt-card"
+      }
+    },
+    {
+      "name": "promise-toast",
+      "type": "registry:component",
+      "title": "Promise Toast",
+      "description": "A pill that follows a promise: a spinner while it runs, then it grows into the result with a drawn tick, or flips to an error.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/promise-toast/promise-toast.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/promise-toast.tsx"
+        }
+      ],
+      "categories": [
+        "toasts"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/promise-toast"
+      }
+    },
+    {
+      "name": "undo-toast",
+      "type": "registry:component",
+      "title": "Undo Toast",
+      "description": "“Deleted. Undo?” with a ring that runs down. Hover to pause it, ⌘Z to undo, and it commits when time is up.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/undo-toast/undo-toast.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/undo-toast.tsx"
+        }
+      ],
+      "categories": [
+        "toasts"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/undo-toast"
+      }
+    },
+    {
+      "name": "achievement-toast",
+      "type": "registry:component",
+      "title": "Achievement Toast",
+      "description": "A game-style unlock: the badge spins in, sparks burst, a shine sweeps across and the XP counts up.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/achievement-toast/achievement-toast.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/achievement-toast.tsx"
+        }
+      ],
+      "categories": [
+        "toasts"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/achievement-toast"
+      }
+    },
+    {
+      "name": "swipe-stack",
+      "type": "registry:component",
+      "title": "Swipe Stack",
+      "description": "Toasts that pile up neatly, fan out on hover or tap with their timers paused, and fly away when you swipe them.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/swipe-stack/swipe-stack.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/swipe-stack.tsx"
+        }
+      ],
+      "categories": [
+        "toasts"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/swipe-stack"
+      }
+    },
+    {
+      "name": "shimmer-text",
+      "type": "registry:component",
+      "title": "Shimmer Text",
+      "description": "A soft band of light that sweeps across the words, for shiny headlines or a “thinking…” label. Pure CSS.",
+      "files": [
+        {
+          "path": "registry/shimmer-text/shimmer-text.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/shimmer-text.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/shimmer-text"
+      }
+    },
+    {
+      "name": "word-roller",
+      "type": "registry:component",
+      "title": "Word Roller",
+      "description": "One word in a sentence keeps changing: the old one rolls up and out, the new one rolls in, and the gap stretches to fit.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/word-roller/word-roller.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/word-roller.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/word-roller"
+      }
+    },
+    {
+      "name": "blur-in",
+      "type": "registry:component",
+      "title": "Blur In",
+      "description": "Text that comes into focus word by word, or letter by letter, as it scrolls into view.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/blur-in/blur-in.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/blur-in.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/blur-in"
+      }
+    },
+    {
+      "name": "scribble",
+      "type": "registry:component",
+      "title": "Scribble",
+      "description": "Circle, underline, box or cross out a word by hand: the pen stroke draws itself when it scrolls into view.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/scribble/scribble.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/scribble.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/scribble"
+      }
+    },
+    {
+      "name": "magnet-weight",
+      "type": "registry:component",
+      "title": "Magnet Weight",
+      "description": "Letters swell and thicken as the cursor passes over them, like a magnet pulling on the type. Shines with variable fonts.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/magnet-weight/magnet-weight.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/magnet-weight.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/magnet-weight"
+      }
+    },
+    {
+      "name": "roll-hover",
+      "type": "registry:component",
+      "title": "Roll Hover",
+      "description": "Hover and each letter rolls up and away while a fresh copy rolls in from below, one after another. Made for nav links and buttons.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/roll-hover/roll-hover.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/roll-hover.tsx"
+        }
+      ],
+      "categories": [
+        "text"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/roll-hover"
+      }
+    },
+    {
+      "name": "stacked-toasts",
+      "type": "registry:component",
+      "title": "Stacked Toasts",
+      "description": "Notifications that pile up politely.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/stacked-toasts/stacked-toasts.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/stacked-toasts.tsx"
+        }
+      ],
+      "categories": [
+        "toasts"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/stacked-toasts"
+      }
+    },
+    {
+      "name": "orbit-loader",
+      "type": "registry:component",
+      "title": "Orbit Loader",
+      "description": "Calm, planetary loading state.",
+      "files": [
+        {
+          "path": "registry/orbit-loader/orbit-loader.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/orbit-loader.tsx"
+        }
+      ],
+      "categories": [
+        "loaders"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/orbit-loader"
+      }
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:component",
+      "title": "One-time Code",
+      "description": "Paste-aware OTP input that auto-advances.",
+      "files": [
+        {
+          "path": "registry/otp-input/otp-input.tsx",
+          "type": "registry:component",
+          "target": "components/bowls/otp-input.tsx"
+        }
+      ],
+      "categories": [
+        "inputs"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/components/otp-input"
+      }
+    },
+    {
+      "name": "block-pricing",
+      "type": "registry:block",
+      "title": "Pricing block",
+      "description": "Three plans with a monthly / yearly switch: prices roll to the new number, the saving shows as a badge, and the popular plan stands out.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "BowlPulp/bowls/spring-toggle",
+        "BowlPulp/bowls/number-ticker"
+      ],
+      "files": [
+        {
+          "path": "blocks/pricing/pricing.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/pricing.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "pricing"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/pricing"
+      }
+    },
+    {
+      "name": "block-navbar",
+      "type": "registry:block",
+      "title": "Navbar block",
+      "description": "Full width at the top, then tucks into a floating pill as you scroll. Links fold into a menu on phones.",
+      "registryDependencies": [
+        "BowlPulp/bowls/pill-navbar"
+      ],
+      "files": [
+        {
+          "path": "blocks/navbar/navbar.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/navbar.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "navigation"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/navbar"
+      }
+    },
+    {
+      "name": "block-stats",
+      "type": "registry:block",
+      "title": "Stats block",
+      "description": "A dark band of big numbers that count up as they scroll into view, each with a line of context.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "BowlPulp/bowls/number-ticker"
+      ],
+      "files": [
+        {
+          "path": "blocks/stats/stats.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/stats.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "social proof"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/stats"
+      }
+    },
+    {
+      "name": "block-testimonials",
+      "type": "registry:block",
+      "title": "Testimonials block",
+      "description": "A wall of quotes in three columns that tilt toward the cursor, with one featured quote on a dark card.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "BowlPulp/bowls/tilt-card"
+      ],
+      "files": [
+        {
+          "path": "blocks/testimonials/testimonials.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/testimonials.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "social proof"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/testimonials"
+      }
+    },
+    {
+      "name": "block-faq",
+      "type": "registry:block",
+      "title": "FAQ block",
+      "description": "Questions that open with a smooth height animation, the + turning into ×, beside a heading and a contact nudge.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "blocks/faq/faq.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/faq.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "faq"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/faq"
+      }
+    },
+    {
+      "name": "block-cta",
+      "type": "registry:block",
+      "title": "Call to action block",
+      "description": "A dark closing band with a big line, a colour-shifting phrase, an email field that morphs as it sends, and three reassurances.",
+      "registryDependencies": [
+        "BowlPulp/bowls/aurora-text",
+        "BowlPulp/bowls/morph-submit"
+      ],
+      "files": [
+        {
+          "path": "blocks/cta/cta.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/cta.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "call to action"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/cta"
+      }
+    },
+    {
+      "name": "block-footer",
+      "type": "registry:block",
+      "title": "Footer block",
+      "description": "Link columns that roll on hover, a newsletter line, socials, and a giant wordmark rising in at the bottom that lights up in colour under the cursor.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "BowlPulp/bowls/roll-hover"
+      ],
+      "files": [
+        {
+          "path": "blocks/footer/footer.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/footer.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "footer"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/footer"
+      }
+    },
+    {
+      "name": "block-footer-minimal",
+      "type": "registry:block",
+      "title": "Footer · Minimal block",
+      "description": "One quiet row: logo, a handful of links and the copyright. Stacks neatly on phones.",
+      "files": [
+        {
+          "path": "blocks/footer-minimal/footer-minimal.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/footer-minimal.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "footer"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/footer-minimal"
+      }
+    },
+    {
+      "name": "block-footer-columns",
+      "type": "registry:block",
+      "title": "Footer · Columns block",
+      "description": "An Apple-style directory: five tight link columns, a hairline, then fine print with legal links and a region switch.",
+      "files": [
+        {
+          "path": "blocks/footer-columns/footer-columns.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/footer-columns.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "footer"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/footer-columns"
+      }
+    },
+    {
+      "name": "block-login",
+      "type": "registry:block",
+      "title": "Login block",
+      "description": "A quiet, centred sign-in: Google and GitHub, or email and password with a show toggle. A spinner while it works and a gentle shake if it fails.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "blocks/login/login.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/login.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "auth"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/login"
+      }
+    },
+    {
+      "name": "block-register",
+      "type": "registry:block",
+      "title": "Register block",
+      "description": "Create an account with name, work email and a password whose four checks tick off as you type. Disabled until it passes and the terms are ticked.",
+      "files": [
+        {
+          "path": "blocks/register/register.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/register.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "auth"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/register"
+      }
+    },
+    {
+      "name": "block-forgot-password",
+      "type": "registry:block",
+      "title": "Forgot password block",
+      "description": "Ask for an email, then a calm “check your inbox” step with a resend link that counts down before it unlocks.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "blocks/forgot-password/forgot-password.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/forgot-password.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "auth"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/forgot-password"
+      }
+    },
+    {
+      "name": "block-product-grid",
+      "type": "registry:block",
+      "title": "Product grid block",
+      "description": "Product cards that grow into a quick view with a quantity picker and add to cart.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "BowlPulp/bowls/zoom-modal",
+        "BowlPulp/bowls/number-stepper"
+      ],
+      "files": [
+        {
+          "path": "blocks/product-grid/product-grid.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/product-grid.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "e-commerce"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/product-grid"
+      }
+    },
+    {
+      "name": "block-contact",
+      "type": "registry:block",
+      "title": "Contact block",
+      "description": "A heading with a hand-drawn circle, ways to reach you, topic chips and a form whose button morphs as it sends.",
+      "registryDependencies": [
+        "BowlPulp/bowls/scribble",
+        "BowlPulp/bowls/morph-submit"
+      ],
+      "files": [
+        {
+          "path": "blocks/contact/contact.tsx",
+          "type": "registry:block",
+          "target": "components/blocks/contact.tsx"
+        }
+      ],
+      "categories": [
+        "blocks",
+        "forms"
+      ],
+      "meta": {
+        "docs": "https://bowls.dev/blocks/contact"
+      }
+    }
+  ]
+}
